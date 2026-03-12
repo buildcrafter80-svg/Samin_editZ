@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>samin_editz_ Website</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+font-family:Arial;
+text-align:center;
+color:white;
+background:linear-gradient(135deg,#000000,#111111,#1a1a1a);
+}
+
+/* Smaller decorated name */
+.name{
+font-size:38px;   /* yahan size chhota kiya */
+font-weight:bold;
+letter-spacing:3px;
+animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{
+text-shadow:0 0 10px #00ffff,0 0 20px #00ffff;
+}
+to{
+text-shadow:0 0 20px #ff00ff,0 0 40px #ff00ff;
+}
+}
+
+#text{
+font-size:24px;
+margin:25px;
+font-weight:bold;
+}
+
+button{
+padding:12px 25px;
+font-size:18px;
+border:none;
+border-radius:12px;
+cursor:pointer;
+background:#00ffff;
+color:black;
+font-weight:bold;
+}
+
+button:hover{
+background:#ff00ff;
+color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="name">✨ samin_editz_ ✨</div>
+
+<div id="text">Button dabao aur message dekho</div>
+
+<button onclick="nextText()">Click for Happiness</button>
+
+<script>
+
+let messages=[
+"😄 Smile karo! Tum bahut awesome ho!",
+"🌟 Tumhari editing bahut mast hai!",
+"🔥 samin_editz_ ek powerful creator hai!",
+"✨ Tumhari creativity amazing hai!",
+"💪 Tum bahut talented ho!",
+"🚀 Tum bahut aage jaoge!",
+"🎉 Tumhari style unique hai!",
+"🌈 Tum bahut special ho!",
+"⭐ Tum bahut creative ho!",
+"👏 Keep going samin_editz_!"
+];
+
+let index=0;
+
+function nextText(){
+
+document.getElementById("text").innerText=messages[index];
+
+index++;
+
+if(index>=messages.length){
+index=0;
+}
+
+}
+
+</script>
+
+</body>
+</html>
